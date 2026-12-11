@@ -44,11 +44,25 @@ While an old plugin is still active, its theme module stays off and wp-admin sho
 - **Google Reviews** (wp-admin → Google Reviews): imported once from Trustindex's table and editable there. The "Verified by Trustindex" badge has been removed.
 - **YouTube feed**: reads the channel's public RSS feed (no API key) and caches it for an hour, keeping a backup copy.
 
+## Deploying with WP Pusher
+
+The repository root is the theme, so WP Pusher can install it directly.
+
+1. On the site, install and activate [WP Pusher](https://wppusher.com/). The free version works because this repo is public; a private repo needs a WP Pusher licence.
+2. Go to WP Pusher → Install Theme and enter:
+   - Repository host: GitHub
+   - Repository: `emmaudebu/purity-tutoring-theme`
+   - Branch: `main`
+   - Optionally tick *Push-to-Deploy*, then add the webhook URL WP Pusher shows to the GitHub repo (Settings → Webhooks), so every push to `main` updates the site.
+3. WP Pusher names the theme folder after the repo (`purity-tutoring-theme`). That's fine: the theme never hard-codes its folder name.
+
+Never edit the theme's files through the WordPress dashboard. The next deploy overwrites them. Change them in git and push.
+
 ## Going live
 
-1. Deploy the theme folder, then activate **Purity Tutoring** (Appearance → Themes). Activation assigns `main-menu` to the Primary location and carries over Astra's logo.
-2. Deactivate, then delete, these plugins: Elementor, Elementor Pro, Extensions for Elementor Form, Class Registration Cards, Purity SEO Sync (both), Purity Tutoring Form, Site Reviews Integration, Smart WhatsApp Enquiries, Student Testimonials, Feeds for YouTube Pro, Widgets for Google Reviews.
-3. Visit any front-end page once so the Google reviews import runs. It must run before Trustindex is deleted, because deleting the plugin can drop its table.
+1. Install the theme with WP Pusher (above), then activate **Purity Tutoring** (Appearance → Themes). Activation assigns `main-menu` to the Primary location and carries over Astra's logo.
+2. Load any front-end page once so the Google reviews import runs. It must run before Trustindex is deleted, because deleting the plugin can drop its table.
+3. Deactivate, then delete, these plugins: Elementor, Elementor Pro, Extensions for Elementor Form, Class Registration Cards, Purity SEO Sync (both), Purity Tutoring Form, Site Reviews Integration, Smart WhatsApp Enquiries, Student Testimonials, Feeds for YouTube Pro, Widgets for Google Reviews.
 4. Also remove, as planned: Astra, Internal Link Juicer, NitroPack, WP-Optimize, UpdraftPlus and WP Migrate DB Pro. Then delete their leftovers: `wp-content/mu-plugins/wp-migrate-db-pro-compatibility.php`, plus WP-Optimize's `advanced-cache.php` and `define('WP_CACHE', true)` in `wp-config.php`. Keep `mu-plugins/burst_rest_api_optimizer.php`, because Burst stays.
 5. Keep: Rank Math, Site Kit, All-in-One Security, Burst Statistics, Akismet.
-6. Delete `wp-content/mu-plugins/purity-preview.php`. It was a local-only preview switch used during the rebuild.
+6. If it's present, delete `wp-content/mu-plugins/purity-preview.php`. It was a local-only preview switch used during the rebuild.
