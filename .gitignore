@@ -1,0 +1,32 @@
+# Whitelist approach: ignore everything, then opt in to what we own.
+/*
+!/.gitignore
+!/README.md
+!/wp-content/
+
+# wp-content: only our code
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/plugins/
+
+# Themes: only the custom theme
+/wp-content/themes/*
+!/wp-content/themes/purity/
+
+# Plugins: custom plugins (source being folded into the theme)
+/wp-content/plugins/*
+!/wp-content/plugins/class-registration-cards/
+!/wp-content/plugins/purity-seo-sync/
+!/wp-content/plugins/purity-seo-sync-v2/
+!/wp-content/plugins/purity-tutoring-form/
+!/wp-content/plugins/site-reviews-plugin/
+!/wp-content/plugins/smart-whatsapp-enquiries/
+!/wp-content/plugins/student-testimonials/
+
+# Build / OS noise
+node_modules/
+vendor/
+.DS_Store
+*.log
+.idea/
+.vscode/
