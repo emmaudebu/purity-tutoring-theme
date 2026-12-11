@@ -1,0 +1,187 @@
+/* About page (former Elementor page #517). */
+
+/* ---------- Intro ---------- */
+.about-intro__inner { flex-direction: row; gap: 40px; min-height: 500px; padding: 80px 0; }
+.about-intro__body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 50%;
+	padding: 10px;
+}
+.about-intro__badge .badge { text-transform: uppercase; }
+.about-intro__text { margin-top: 35px; font-size: 17px; color: #000; }
+.about-intro__text p { margin: 0 0 1.6em; }
+.about-intro__btn {
+	font-size: 19px;
+	text-transform: capitalize;
+	background: rgba(8, 11, 128, .95);
+	border: 1px solid #6c6767;
+	border-radius: 2px;
+}
+.about-intro__media {
+	position: relative;
+	width: 50%;
+	min-height: 70px;
+	padding: 10px;
+	border-radius: 15px;
+	overflow: hidden;
+}
+.about-intro__media::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(rgba(10, 15, 125, .38) 0%, #0d1eb3 100%);
+	border-radius: inherit;
+	opacity: .5;
+}
+
+/* ---------- Vision & mission ---------- */
+.about-values { margin-top: 31px; background: #e6f3ff; }
+.about-values__inner { flex-direction: row; padding: 97px 0 98px; }
+.value-card {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 20px;
+	padding: 40px;
+	background: #fff;
+	border: 1px solid var(--c-text);
+	border-radius: 20px;
+	box-shadow: 0 0 2px rgba(0, 0, 0, .5);
+}
+.value-card .framed-icon { --icon-bg: #fff; }
+.value-card__title { font-size: 29px; color: #070fab; }
+.value-card__text { font-size: 18px; color: #000; }
+.value-card__text p { margin: 0; }
+
+/* ---------- Founder ---------- */
+.about-founder { background: #08044d; }
+.about-founder__inner { padding: 80px 0; }
+.about-founder__eyebrow { text-align: center; }
+.about-founder__eyebrow .badge {
+	font-size: 21px;
+	font-weight: 700;
+	text-transform: uppercase;
+	color: #d89d08;
+	background: transparent;
+}
+.about-founder__quote {
+	padding: 0 50px 30px;
+	font-family: var(--font-montserrat);
+	font-size: 57px;
+	color: #fff;
+	text-align: center;
+}
+.about-founder__row { display: flex; gap: 0 50px; padding: 10px; }
+.about-founder__photo-card {
+	position: relative;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	padding: 10px;
+	background: #fff;
+	border-radius: 18px;
+}
+.about-founder__photo {
+	height: 471px;
+	background: #fff no-repeat 50% 50% / cover;
+	border-radius: 16px;
+}
+.about-founder__name {
+	position: absolute;
+	left: 120px;
+	bottom: 2px;
+	width: 53%;
+	min-height: 60px;
+	padding: 10px;
+	text-align: center;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 0 3px rgba(0, 0, 0, .5);
+}
+.about-founder__name h3 {
+	margin: 0;
+	font-family: var(--font-roboto);
+	font-size: 19px;
+	line-height: 1.3;
+	color: #110ca9;
+}
+.about-founder__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	justify-content: center;
+	gap: 20px;
+	padding: 10px;
+}
+.about-founder__text { font-size: 19px; color: #fff; }
+.about-founder__text p { margin: 0 0 1.6em; }
+
+/* ---------- Why choose ---------- */
+.about-why__inner { padding: 80px 0 40px; }
+.about-why__head { display: flex; gap: 20px; padding: 10px; }
+.about-why__intro { display: flex; flex: 1; flex-direction: column; gap: 20px; padding: 10px; }
+.about-why__title { font-family: var(--font-montserrat); font-size: 29px; font-weight: 700; color: #070fab; }
+.about-why__text { font-size: 18px; color: #000; }
+.about-why__text p { margin: 0; }
+.about-why__action { display: flex; flex: 1; flex-direction: column; justify-content: center; padding: 10px; text-align: right; }
+.about-why__btn {
+	align-self: flex-end;
+	font-size: 19px;
+	text-transform: capitalize;
+	background: rgba(5, 86, 22, .95);
+	border: 1px solid #6c6767;
+	border-radius: 2px;
+}
+.about-why__grid { display: flex; flex-direction: column; gap: 20px; padding: 10px; }
+.about-why__row { display: flex; gap: 20px; padding: 10px; }
+.reason-card {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 20px;
+	padding: 40px;
+	background: #e6f3ff;
+	border-radius: 20px;
+}
+.reason-card__title { font-size: 23px; color: #070fab; }
+.reason-card__text { font-size: 17px; color: #080808; }
+.reason-card__text p { margin: 0; }
+
+/* ---------- CTA ---------- */
+.about-cta { margin-top: 43px; }
+
+/* ==========================================================================
+   Tablet (≤1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+	.about-intro__inner { flex-direction: column; padding: 23px; }
+	.about-intro__body, .about-intro__media { width: 100%; }
+	.about-intro__badge { text-align: center; }
+	.about-intro__text { font-size: 18px; }
+	.about-intro__media { min-height: 399px; }
+}
+
+/* ==========================================================================
+   Mobile (≤767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+	.about-intro__text { font-size: 14px; }
+	.about-intro__btn { display: flex; width: 100%; font-size: 15px; }
+	.about-intro__media { min-height: 257px; }
+
+	.about-values__inner { flex-wrap: wrap; padding: 12px; }
+	.value-card { flex: 1 1 100%; padding: 13px; }
+
+	.about-founder__quote { font-size: 17px; }
+	.about-founder__row { flex-wrap: wrap; }
+	.about-founder__photo-card, .about-founder__body { flex: 1 1 100%; }
+	.about-founder__photo { height: 296px; }
+	.about-founder__name { left: 37px; bottom: -44px; width: 253px; min-height: 80px; }
+	.about-founder__body { margin-top: 48px; }
+
+	.about-why__head, .about-why__row { flex-wrap: wrap; }
+	.about-why__intro, .about-why__action, .reason-card { flex: 1 1 100%; }
+	.about-why__btn { align-self: stretch; font-size: 15px; }
+}

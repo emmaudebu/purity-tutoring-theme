@@ -1,0 +1,115 @@
+/* Enquiry form — matches the former Elementor Pro "ENQUIRIES" form styling. */
+
+.enquiry-form {
+	display: flex;
+	flex-direction: column;
+	gap: 26px;
+	padding: 18px;
+	font-family: var(--font-roboto, "Roboto", sans-serif);
+}
+.enquiry-form__hp {
+	position: absolute !important;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+.enquiry-form__field { display: flex; flex-direction: column; }
+.enquiry-form__field label {
+	padding-bottom: 4px;
+	font-size: 14px;
+	line-height: 20px;
+	color: #061474;
+}
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+	width: 100%;
+	max-width: 100%;
+	margin: 0;
+	font-family: inherit;
+	font-size: 16px;
+	font-weight: 400;
+	color: #0a148a;
+	background-color: #e6f3ff;
+	border: 1px solid #69727d;
+	border-radius: 15px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+	outline: 0;
+	transition: border-color .2s;
+}
+.enquiry-form input {
+	height: 40px;
+	padding: 12px 16px;
+	line-height: 24px;
+}
+.enquiry-form input::placeholder,
+.enquiry-form textarea::placeholder { color: #0a148a; opacity: .6; }
+.enquiry-form input:focus,
+.enquiry-form select:focus,
+.enquiry-form textarea:focus { border-color: #0c088e; box-shadow: 0 0 0 1px rgba(12, 8, 142, .25); }
+.enquiry-form textarea {
+	height: 102px;
+	padding: 5px 14px;
+	line-height: 1.4;
+	resize: vertical;
+}
+
+.enquiry-form__select { position: relative; display: flex; color: #0a148a; }
+.enquiry-form select {
+	height: 40px;
+	padding: 5px 20px 5px 14px;
+	-webkit-appearance: none;
+	appearance: none;
+	cursor: pointer;
+}
+.enquiry-form__select svg {
+	position: absolute;
+	top: 50%;
+	right: 10px;
+	transform: translateY(-50%);
+	pointer-events: none;
+}
+
+/* intl-tel-input */
+.enquiry-form .iti { display: block; width: 100%; }
+.enquiry-form .iti input.iti__tel-input { padding-right: 6px; padding-left: 52px; }
+.enquiry-form .iti__country-container { padding: 1px; }
+.enquiry-form .iti__selected-country { border-radius: 15px 0 0 15px; }
+
+.enquiry-form__field--submit { margin-top: 0; }
+.enquiry-form__submit {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	min-height: 40px;
+	padding: 0 24px;
+	font-family: inherit;
+	font-size: 18px;
+	font-weight: 500;
+	line-height: 1;
+	color: #fff;
+	background-color: #0c088e;
+	border: 0;
+	border-radius: 3px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+	cursor: pointer;
+	transition: opacity .2s;
+}
+.enquiry-form__submit:hover { opacity: .92; }
+.enquiry-form.is-busy .enquiry-form__submit { opacity: .55; cursor: progress; }
+
+.enquiry-form__error {
+	display: block;
+	margin-top: 4px;
+	font-size: 13px;
+	color: #d9534f;
+}
+.enquiry-form__message { margin-top: -10px; font-size: 15px; }
+.enquiry-form__message.is-success { color: #5cb85c; }
+.enquiry-form__message.is-error { color: #d9534f; }
+
+@media (max-width: 767px) {
+	.enquiry-form { padding: 0; }
+}

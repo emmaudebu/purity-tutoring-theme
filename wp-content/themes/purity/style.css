@@ -1,0 +1,14 @@
+/*
+Theme Name: Purity Tutoring
+Theme URI: https://puritytutoringservice.com/
+Author: Purity Tutoring Services
+Description: Custom, page-builder-free theme for Purity Tutoring Services. Bundles the site's former custom plugins (class registration cards, enrollment form, WhatsApp enquiries, student testimonials, site reviews) and native replacements for the Elementor form, Google reviews widget and YouTube feed.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: purity
+*/
+
+/* Styles live in assets/css/. This file only carries the theme header. */

@@ -1,0 +1,169 @@
+/* NCLEX Review page (former Elementor page #804). */
+
+/* ---------- Hero ---------- */
+.nclex-hero { position: relative; padding: 0 90px; background: #000774; }
+.nclex-hero::before { background-size: contain; }
+.nclex-hero__inner { padding: 90px 0; text-align: center; }
+.nclex-hero__badge .badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	text-transform: uppercase;
+	color: #fcad0e;
+	background: rgba(239, 239, 239, .44);
+}
+.nclex-hero__title { font-size: 18px; color: #fff; }
+.nclex-hero__title span { color: #dda70c; }
+.nclex-hero__text { font-size: 17px; color: #fff; }
+.nclex-hero__text p { margin: 0; }
+.nclex-hero__actions { display: flex; justify-content: center; gap: 20px; padding: 10px; }
+.nclex-hero__actions .e-btn { text-transform: capitalize; }
+.nclex-hero__actions .e-btn--outline { color: #fff; }
+
+/* ---------- Program tracks ---------- */
+.nclex-tracks { margin-top: -35px; }
+.nclex-tracks__inner { flex-direction: row; gap: 6px 28px; }
+.track-card {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 20px;
+	padding: 31px 31px 3px;
+	background: #e3f0fb;
+	border-radius: 10px;
+}
+.track-card__badge { text-transform: uppercase; color: #1b0783; background: #d5e0f5; border-radius: 3px; }
+.track-card__text { margin-bottom: 14px; color: #000; }
+.track-card__text h3 { margin: 0 0 20px; font-size: 1.5rem; line-height: 1.3; color: #000080; }
+.track-card__text p { margin: 0; }
+.track-card__list { font-size: 16px; color: #000; }
+.track-card__footer {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	margin-top: 14px;
+	padding: 10px;
+	border-top: 1px solid rgba(106, 101, 101, .42);
+}
+.track-card__meta { gap: 16px; font-size: 19px; color: #061442; background: transparent; }
+.track-card__meta:hover, .track-card__meta:focus { color: #061442; }
+span.track-card__meta { cursor: default; }
+
+/* ---------- Live schedule ---------- */
+.nclex-schedule { margin-top: 49px; background: #e3f0fb; }
+.nclex-schedule__inner { flex-direction: row; gap: 0; padding: 67px 0; }
+.nclex-schedule__media, .nclex-schedule__body { display: flex; flex-direction: column; gap: 20px; width: 50%; padding: 10px; }
+.nclex-schedule__poster {
+	position: relative;
+	flex: 1;
+	min-height: 559px;
+	background: #fff no-repeat 50% 50% / cover;
+	border: 11px solid #fff;
+	border-radius: 20px;
+}
+.nclex-schedule__poster::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(185deg, rgba(255, 255, 255, .34) 35%, #4429f2 100%);
+	border-radius: 9px;
+	opacity: .16;
+}
+
+.section-intro__title { margin: 0 0 9px; font-family: var(--font-roboto); font-size: 1.5rem; line-height: 1.3; color: #000774; }
+.section-intro__text { margin: 0; font-family: var(--font-roboto); color: #000; }
+
+.nclex-schedule__cohorts { display: flex; flex-direction: column; gap: 20px; padding: 10px; }
+.cohort-card { display: flex; flex-direction: column; gap: 20px; padding: 40px; background: #fff; border-radius: 20px; }
+.cohort-card__title { font-size: 23px; color: #070fab; }
+.cohort-card__text { font-size: 17px; color: #09196f; }
+.cohort-card__text p { margin: 0; }
+.cohort-card--evening .cohort-card__text { color: #080808; }
+.cohort-card--evening .cohort-card__text strong { color: #000080; }
+
+/* ---------- Curriculum modules ---------- */
+.nclex-modules { padding: 0 60px; }
+.nclex-modules__inner { flex-direction: row; padding: 60px 0; }
+.nclex-modules__body { display: flex; flex-direction: column; gap: 20px; width: 50%; padding: 10px; }
+.nclex-modules__media {
+	position: relative;
+	width: 50%;
+	min-height: 507px;
+	padding: 10px;
+	background: no-repeat 50% 50% / cover;
+	border-radius: 20px;
+}
+.nclex-modules__media::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(150deg, #fff 0%, #0c157f 100%);
+	border-radius: inherit;
+	opacity: .2;
+}
+
+.accordion__item { display: flex; flex-direction: column; }
+.accordion__title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px;
+	font-family: var(--font-roboto);
+	font-size: 19px;
+	font-weight: 500;
+	line-height: 1.65;
+	color: #0b1466;
+	border: 1px solid #d5d8dc;
+	list-style: none;
+	cursor: pointer;
+}
+.accordion__title::-webkit-details-marker { display: none; }
+.accordion__item[open] > .accordion__title { color: #1f2124; }
+.accordion__icon { display: flex; width: 13px; font-size: 15px; }
+.accordion__icon .fa-minus, .accordion__item[open] .accordion__icon .fa-plus { display: none; }
+.accordion__item[open] .accordion__icon .fa-minus { display: block; }
+.accordion__panel {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 10px;
+	background: #04135a;
+	border: 1px solid #d5d8dc;
+	border-radius: 13px;
+}
+.accordion__panel .e-text { padding: 15px; color: #fff; }
+.accordion__panel .e-text p { margin: 0; }
+
+.nclex-modules__btn { font-size: 26px; text-transform: capitalize; background: #065611; }
+
+.nclex-cta { margin-top: 43px; }
+
+/* ==========================================================================
+   Mobile (≤767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+	.nclex-hero { padding: 0 10px; }
+	.nclex-hero::before { background-position: 50% 50%; background-size: cover; }
+	.nclex-hero__inner { padding: 69px 0; }
+	.nclex-hero__title { font-size: 22px; }
+	.nclex-hero__actions { flex-wrap: wrap; }
+
+	.nclex-tracks__inner { flex-wrap: wrap; }
+	.track-card { flex: 1 1 100%; }
+	.track-card__footer { flex-wrap: wrap; justify-content: center; gap: 0; }
+
+	.nclex-schedule__inner { flex-wrap: wrap; }
+	.nclex-schedule__media, .nclex-schedule__body { width: 100%; }
+	.nclex-schedule__poster { min-height: 334px; }
+
+	.nclex-modules { padding: 0 15px; }
+	.nclex-modules__inner { flex-wrap: wrap; padding: 15px 0; }
+	.nclex-modules__body, .nclex-modules__media { width: 100%; }
+	.nclex-modules__media { min-height: 336px; }
+}
+
+/* Astra's smaller h2/h3 sizes start at 921px. */
+@media (max-width: 921px) {
+	.track-card__text h3 { font-size: 1.25rem; }
+	.section-intro__title { font-size: 1.25rem; }
+}

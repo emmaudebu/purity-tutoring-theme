@@ -1,0 +1,407 @@
+/* Home page (former Elementor page #12). */
+
+.section-title { font-size: 38px; font-weight: 800; line-height: 39px; color: #0c057f; }
+
+/* ---------- Hero ---------- */
+.home-hero {
+	position: relative;
+	display: flex;
+	min-height: 740px;
+	background: no-repeat 50% 100% / cover;
+}
+.home-hero::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(125deg, #1508a2 41%, rgba(74, 96, 199, .73) 75%);
+	opacity: .88;
+}
+.home-hero__inner {
+	position: relative;
+	display: flex;
+	align-items: center;
+	width: 100%;
+	max-width: var(--container);
+	margin: 0 auto;
+}
+.home-hero__content {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 15px;
+	width: 61%;
+	padding: 10px;
+}
+.home-hero__eyebrow {
+	display: inline-block;
+	padding: 12px 24px;
+	font-family: var(--font-roboto);
+	font-size: 15px;
+	font-weight: 500;
+	line-height: 1;
+	text-transform: uppercase;
+	color: #dda70b;
+	background: rgba(255, 255, 255, .19);
+	border: 1px solid #6c6767;
+	border-radius: 50px;
+}
+.home-hero__title {
+	margin: 0;
+	font-family: var(--font-roboto);
+	font-size: 67px;
+	font-weight: 800;
+	line-height: 58px;
+	color: #fff;
+}
+.home-hero__title span { color: #dda70c; }
+.home-hero__lead {
+	margin: 0;
+	font-family: var(--font-roboto);
+	font-size: 21px;
+	line-height: 1.65;
+	color: #fffcfc;
+}
+.home-hero__actions { display: flex; gap: 20px; padding: 10px; }
+.home-hero__btn { flex: none; margin: 3px; padding: 12px 24px; font-size: 20px; border-radius: 5px; }
+.home-hero__btn--ghost { color: #fff; border-color: #fff; }
+
+/* ---------- Welcome ---------- */
+.home-welcome { margin-top: 71px; }
+.home-welcome__inner { flex-direction: row; gap: 52px; }
+.home-welcome__photo {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: 50%;
+	min-height: 391px;
+	padding: 10px;
+	background: 50% 50% / cover;
+	border-radius: 15px;
+}
+.home-welcome__photo::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(rgba(10, 15, 125, .38) 0%, #0d1eb3 100%);
+	border-radius: inherit;
+	opacity: .5;
+}
+.home-welcome__badge {
+	position: absolute;
+	left: 65px;
+	bottom: -16px;
+	width: 73%;
+	min-height: 60px;
+	padding: 10px;
+	text-align: center;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 0 3px rgba(0, 0, 0, .5);
+}
+.home-welcome__badge h3 {
+	margin: 0;
+	font-family: var(--font-roboto);
+	font-size: 29px;
+	font-weight: 600;
+	line-height: 1.3;
+	color: #110ca9;
+}
+.home-welcome__badge p { margin: 0; font-family: var(--font-roboto); color: #000; }
+.home-welcome__body { display: flex; flex-direction: column; gap: 20px; width: 50%; padding: 10px; }
+.home-welcome__title { font-size: 38px; font-weight: 800; line-height: 39px; color: #0c057f; }
+.home-welcome__text { font-size: 19px; }
+.home-welcome__text p { margin: 0; }
+
+.program-box {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 20px;
+	background: #eaf5ff;
+	border-radius: 10px;
+}
+.program-box .icon-box__text { font-size: 16px; }
+.program-box__link { color: #050a69; background: transparent; }
+.program-box__link:hover, .program-box__link:focus { color: #050a69; }
+
+/* ---------- Enrollment cards ---------- */
+.home-enroll { margin-top: 143px; }
+.home-enroll__inner { padding: 0 0 88px; }
+.home-enroll__badge { margin-bottom: -34px; text-align: center; }
+
+/* ---------- Review programs ---------- */
+.home-programs { background: #e6f3ff; }
+.home-programs__inner { padding: 106px 0 90px; }
+.home-programs .section-title { text-align: center; }
+.home-programs__intro { margin-bottom: 21px; font-size: 18px; color: #000; text-align: center; }
+.home-programs__intro p { margin: 0; }
+.home-programs__row { display: flex; gap: 20px; padding: 10px; }
+.program-card {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 20px;
+	padding: 40px;
+	background: #fff;
+	border-radius: 20px;
+	transition: box-shadow .3s;
+}
+.program-card:hover { box-shadow: 0 0 10px rgba(0, 0, 0, .5); }
+.program-card__icon {
+	display: inline-flex;
+	align-self: flex-start;
+	padding: 14px;
+	line-height: 0;
+	background: #e8f0f7;
+	border: 3px solid rgba(110, 193, 228, .09);
+	border-radius: 50%;
+	margin-bottom: 7px;
+}
+.program-card__icon img { width: 20px; height: 20px; }
+.program-card__title { font-size: 23px; color: #070fab; }
+.program-card__text { font-size: 18px; }
+.program-card__text p { margin: 0 0 1.75em; }
+
+/* ---------- NP offer ---------- */
+.home-np__inner { flex-direction: row; gap: 18px; padding: 50px 0; }
+.home-np__image {
+	width: 50%;
+	min-height: 561px;
+	padding: 10px;
+	background: no-repeat 0 0 / contain;
+	border-radius: 10px;
+}
+.home-np__body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 20px;
+	width: 50%;
+	padding: 0 30px;
+}
+.home-np__title { font-size: 38px; font-weight: 800; line-height: 39px; color: #057f2b; }
+.home-np__text { font-size: 18px; color: #000; }
+.home-np__text span, .home-np__text strong { font-size: 16px; line-height: 1.65; }
+.home-np__text p { margin: 0 0 3px; }
+.home-np__btn {
+	margin: 3px;
+	font-size: 20px;
+	background: #176405;
+	border: 1px solid #fff;
+	border-radius: 5px;
+}
+
+/* ---------- Instructor contact band (template-parts/instructor-contact.php) ---------- */
+.instructor-band { padding: 0 20px; background: #000080; }
+.instructor-band__inner {
+	max-width: var(--container);
+	margin: 0 auto;
+	padding: calc(60px + 4rem) calc(10px + 1rem);
+}
+.instructor-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2rem;
+	max-width: 900px;
+	margin: 2rem auto 0;
+	padding: 2rem;
+	text-align: center;
+	background: #fff;
+	border-radius: 15px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, .1);
+}
+.instructor-card__info { display: flex; flex: 1; align-items: center; gap: 1.5rem; min-width: 300px; }
+.instructor-card__photo { width: 80px; height: auto; border-radius: 50px; object-fit: cover; }
+.instructor-card__details { color: #2c3e50; text-align: left; }
+.instructor-card__details h3 { margin: 0; font-size: 1.5rem; line-height: 1.3; color: #2c3e50; }
+.instructor-card__details p { margin: .5rem 0 0; font-size: 12px; color: #666; }
+.instructor-card__badge {
+	display: inline-block;
+	margin-top: .5rem;
+	padding: .25rem .75rem;
+	font-size: .875rem;
+	color: #fff;
+	background: #27ae60;
+	border-radius: 15px;
+}
+.instructor-card__button {
+	display: inline-flex;
+	align-items: center;
+	gap: .5rem;
+	padding: 1rem 2rem;
+	font-weight: 700;
+	line-height: 1;
+	color: #fff;
+	background: #3498db;
+	border-radius: 30px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+	transition: all .3s ease;
+}
+.instructor-card__button:hover,
+.instructor-card__button:focus {
+	color: #fff;
+	background: #2980b9;
+	transform: translateY(-2px);
+	box-shadow: 0 4px 15px rgba(52, 152, 219, .3);
+}
+
+/* ---------- YouTube ---------- */
+.home-youtube__inner { padding: 124px 0 76px; }
+.home-youtube__badge .badge { text-transform: uppercase; }
+.home-youtube__intro p { margin: 0 0 28px; }
+.home-youtube__feed { margin-top: -39px; }
+
+/* ---------- CTA bands ---------- */
+.home-cta { margin-top: 43px; }
+
+/* ---------- Reviews ---------- */
+.home-reviews {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	padding: 70px 0 0;
+	background: #ddeaf6;
+}
+.home-reviews__title { margin: 14px 0 -7px; }
+.home-reviews__lead {
+	margin: 0 0 17px;
+	font-family: var(--font-roboto);
+	font-size: 21px;
+	font-weight: 800;
+	line-height: 1.65;
+	color: #000;
+	text-align: center;
+}
+.home-reviews__btn {
+	text-transform: capitalize;
+	background: rgba(8, 11, 128, .95);
+	border: 1px solid #6c6767;
+	border-radius: 50px;
+}
+.home-reviews__carousel,
+.home-reviews__testimonials { width: 100%; }
+.home-reviews__testimonials { margin-top: 20px; padding: 0 20px 59px; } /* +20px: gap left by the (invisible) old Trustindex widget */
+
+/* ---------- Follow us ---------- */
+.home-follow__title { padding: 43px 0 31px; font-size: 1.875rem; color: #080f98; text-align: center; }
+.home-socials { padding: 0 41px; }
+.home-socials__inner { flex-direction: row; justify-content: center; gap: 20px; padding: 4px 0 41px; }
+.social-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 14px;
+	font-family: var(--font-roboto);
+	text-align: center;
+	border: 1px solid var(--c-text);
+	border-radius: 10px;
+}
+.social-card__icon { display: block; font-size: 50px; line-height: 1; margin-bottom: 15px; }
+.social-card__icon i { display: block; }
+.social-card__title { margin: 0; font-size: 1.5rem; line-height: 1.3; color: #081b85; transition: color .3s; }
+.social-card:hover .social-card__title { color: #0c0e0e; }
+.social-card__text { margin: 0; font-size: 18px; color: #080808; }
+
+/* ---------- Journey + enquiry form ---------- */
+.home-journey { position: relative; padding: 0; background: #ddeaf6; }
+.home-journey__inner { flex-direction: row; align-items: center; gap: 0 40px; padding: 70px 0; }
+.home-journey__intro { display: flex; flex-direction: column; gap: 20px; width: 50%; padding: 10px; }
+.home-journey__title { font-size: 45px; color: #0c0c9c; }
+.home-journey__text { color: #0b0a0a; }
+.home-journey__text p { margin: 0 0 1.75em; }
+.home-journey__list { font-family: var(--font-roboto); font-size: 18px; color: #09187d; }
+.home-journey__list li + li { margin-top: 15px; }
+.home-journey__list i { width: auto; margin-right: 11px; font-size: 24px; color: #2b960e; }
+.home-journey__form {
+	width: 50%;
+	padding: 21px;
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, .5);
+}
+
+/* ==========================================================================
+   Tablet (≤1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+	.home-welcome { margin-top: 0; padding: 0; }
+	.home-welcome__inner { flex-direction: column; align-items: center; padding: 0; }
+	.home-welcome__badge { left: 37px; bottom: -30px; width: 280px; }
+	.home-np__inner { flex-direction: column; }
+	.home-np__image, .home-np__body { width: 100%; }
+	.home-np__image { min-height: 620px; background-size: cover; }
+	.home-youtube__badge, .home-youtube__inner > .section-title, .home-youtube__intro { text-align: center; }
+	.home-reviews__lead { text-align: center; }
+	.home-socials__inner { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+	.instructor-card { padding: 1.5rem; }
+	.instructor-card__info { flex-direction: column; justify-content: center; }
+	.instructor-card__details { text-align: center; }
+}
+
+/* ==========================================================================
+   Mobile (≤767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+	.band__inner { flex-wrap: wrap; }
+
+	.home-hero { min-height: 640px; background-position: 50% 0; }
+	.home-hero__inner { flex-direction: column; justify-content: center; }
+	/* The old layout had an empty 20px column under the text on mobile. */
+	.home-hero__inner::after { content: ""; height: 20px; }
+	.home-hero__content { width: 100%; align-items: stretch; text-align: center; }
+	.home-hero__eyebrow { font-size: 11px; }
+	.home-hero__title { font-size: 32px; line-height: 1.2; }
+	.home-hero__lead { font-size: 19px; }
+	.home-hero__actions { flex-wrap: wrap; justify-content: center; gap: 6px; }
+	.home-hero__btn { width: 100%; }
+
+	.home-welcome { margin-top: 0; padding: 0 9px; }
+	.home-welcome__inner { padding: 9px 0; }
+	.home-welcome__photo, .home-welcome__body { width: 100%; }
+	.home-welcome__photo { min-height: 370px; }
+	.home-welcome__badge { left: 37px; bottom: -44px; width: 253px; min-height: 80px; }
+	.home-welcome__badge h3 { font-size: 17px; }
+	.home-welcome__badge p { font-size: 13px; }
+	.home-welcome__title { font-size: 35px; line-height: 1.1; }
+	.program-box .icon-box { flex-direction: column; text-align: center; }
+
+	.home-enroll { margin-top: 47px; }
+	.home-enroll__inner { padding: 11px; }
+
+	.home-programs__intro { padding: 6px; }
+	.home-programs__row { flex-wrap: wrap; }
+	.program-card { flex: 1 1 100%; }
+
+	.home-np__inner { padding: 19px; }
+	.home-np__image { min-height: 322px; }
+	.home-np__body { padding: 0; }
+	.home-np__title { font-size: 28px; line-height: 1.1; }
+	.home-np__text { font-size: 15px; }
+	.home-np__btn { display: flex; width: calc(100% - 6px); }
+
+
+	.instructor-band { padding: 0; }
+	.instructor-band__inner { padding: calc(10px + 4rem) calc(10px + 1rem); }
+
+
+	.home-reviews__title { font-size: 30px; }
+	.home-reviews__lead { font-size: 16px; }
+	.home-reviews__btn { font-size: 11px; }
+
+	.home-journey__inner { flex-direction: column; padding: 71px 18px 18px; }
+	.home-journey__intro, .home-journey__form { width: 100%; }
+	.home-journey__title { font-size: 25px; }
+	.home-journey__form { padding: 15px 15px 15px 8px; }
+}
+
+/* Astra's smaller h2/h3 sizes start at 921px. */
+@media (max-width: 921px) {
+	.home-follow__title { font-size: 1.5625rem; }
+	.social-card__title { font-size: 1.25rem; }
+}
