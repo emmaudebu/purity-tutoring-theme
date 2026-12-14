@@ -35,6 +35,7 @@ Pages use `page-templates/{page-slug}.php` when one exists, otherwise `page.php`
 | enquiry-form | Elementor Pro "ENQUIRIES" form + Extensions for Elementor Form (phone country code) | `[purity_enquiry_form]` |
 | google-reviews | Widgets for Google Reviews (Trustindex) | `[purity_google_reviews]` (also answers `[trustindex]`) |
 | youtube-feed | Feeds for YouTube Pro (`streamtube-pro-developer`) | `[purity_youtube_feed]` (also answers `[youtube-feed]`) |
+| github-deploy | WP Pusher (deploys the theme from GitHub, including private repos) | — |
 
 The first five are the original plugin code with only their bootstrap changed. Their data (post types, options, the `wp_purity_*` tables) is untouched.
 
@@ -44,23 +45,24 @@ While an old plugin is still active, its theme module stays off and wp-admin sho
 - **Google Reviews** (wp-admin → Google Reviews): imported once from Trustindex's table and editable there. The "Verified by Trustindex" badge has been removed.
 - **YouTube feed**: reads the channel's public RSS feed (no API key) and caches it for an hour, keeping a backup copy.
 
-## Deploying with WP Pusher
+## Deploying from GitHub
 
-The repository root is the theme, so WP Pusher can install it directly.
+The theme deploys itself from GitHub (module `github-deploy`, wp-admin → Appearance → Theme Deploy), so WP Pusher isn't needed. It works with a public or a private repository.
 
-1. On the site, install and activate [WP Pusher](https://wppusher.com/). The free version works because this repo is public; a private repo needs a WP Pusher licence.
-2. Go to WP Pusher → Install Theme and enter:
-   - Repository host: GitHub
-   - Repository: `emmaudebu/purity-tutoring-theme`
-   - Branch: `main`
-   - Optionally tick *Push-to-Deploy*, then add the webhook URL WP Pusher shows to the GitHub repo (Settings → Webhooks), so every push to `main` updates the site.
-3. WP Pusher names the theme folder after the repo (`purity-tutoring-theme`). That's fine: the theme never hard-codes its folder name.
+- **Deploy now** downloads the latest commit on the branch and replaces the theme's files. The theme folder keeps its current name.
+- **Push-to-deploy**: add the webhook shown on that page to the GitHub repo (Settings → Webhooks, content type `application/json`, the secret from the page, push event only). Every push to the branch then deploys within a few seconds. Requests without GitHub's signature are rejected.
+- **Private repository**: create a fine-grained personal access token (GitHub → Settings → Developer settings → Fine-grained tokens) limited to this repository, with *Contents: Read-only*. Paste it on the Theme Deploy page, or add `define( 'PURITY_DEPLOY_TOKEN', 'github_pat_…' );` to `wp-config.php`. Replace it before it expires; the page shows GitHub's error if it stops working.
+- A theme folder that is a git checkout (like a local development copy) refuses to deploy, so a deploy can never wipe your repo.
+
+The status table on the page shows the deployed commit, the latest commit on GitHub and the last error. The `purity_deployed` action fires after each deploy (for example, to purge a page cache).
+
+First-time setup on a site that doesn't have this module yet: install the theme once by any means (WP Pusher while the repo is still public, or upload a zip), then configure Theme Deploy, then make the repo private if you want and remove WP Pusher so the two don't both deploy.
 
 Never edit the theme's files through the WordPress dashboard. The next deploy overwrites them. Change them in git and push.
 
 ## Going live
 
-1. Install the theme with WP Pusher (above), then activate **Purity Tutoring** (Appearance → Themes). Activation assigns `main-menu` to the Primary location and carries over Astra's logo.
+1. Install the theme (see "First-time setup" above), then activate **Purity Tutoring** (Appearance → Themes). Activation assigns `main-menu` to the Primary location and carries over Astra's logo.
 2. Load any front-end page once so the Google reviews import runs. It must run before Trustindex is deleted, because deleting the plugin can drop its table.
 3. Deactivate, then delete, these plugins: Elementor, Elementor Pro, Extensions for Elementor Form, Class Registration Cards, Purity SEO Sync (both), Purity Tutoring Form, Site Reviews Integration, Smart WhatsApp Enquiries, Student Testimonials, Feeds for YouTube Pro, Widgets for Google Reviews.
 4. Also remove, as planned: Astra, Internal Link Juicer, NitroPack, WP-Optimize, UpdraftPlus and WP Migrate DB Pro. Then delete their leftovers: `wp-content/mu-plugins/wp-migrate-db-pro-compatibility.php`, plus WP-Optimize's `advanced-cache.php` and `define('WP_CACHE', true)` in `wp-config.php`. Keep `mu-plugins/burst_rest_api_optimizer.php`, because Burst stays.

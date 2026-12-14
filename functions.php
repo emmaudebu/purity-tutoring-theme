@@ -32,6 +32,7 @@ $purity_modules = array(
 	'enquiry-form/enquiry-form.php'                          => false,
 	'google-reviews/google-reviews.php'                      => false,
 	'youtube-feed/youtube-feed.php'                          => false,
+	'github-deploy/github-deploy.php'                        => false,
 );
 
 $purity_skipped = array();
