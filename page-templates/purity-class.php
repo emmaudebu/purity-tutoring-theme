@@ -54,18 +54,18 @@ $programs = array(
 		'height'   => 446,
 		'anchor'   => 'pmp',
 		'tags'     => array(
-			array( 'PMHNP Certification', 'blue' ),
+			array( 'NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP )', 'blue' ),
 			array( '4 Weeks Intensive', 'blue' ),
 			array( 'Direct Clinical Mentorship', 'mint' ),
 		),
-		'title'    => 'PMHNP Board Certification 4-Weeks Review',
+		'title'    => 'NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) Board Certification 4-Weeks Review',
 		'text'     => 'High-yield Psychiatric-Mental Health Nurse Practitioner board review. Complete systematic analysis of psychopharmacology, DSM-5-TR diagnostic criteria, psychotherapy modalities, legal &amp; ethical guidelines, and psychiatric emergency management led directly by Dr. Kemi Akinlawon.',
 		'schedule' => array(
 			array( 'far fa-clock', 'Mon, Tue & Wednesday', '10:00 AM – 1:00 PM CST Live Interactive Lecture Series' ),
 			array( 'far fa-comments', 'Sunday Clinical Q&A', '2:00 PM – 5:00 PM CST Live Case Analysis & Rationales' ),
 		),
-		'points'   => array( 'Target Candidate: PMHNP graduates preparing for ANCC certification and licensure.', 'Deep dive into psychotropics receptor affinities, neurobiology, and black-box warnings.' ),
-		'url'      => 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlencode( 'Hello Dr. Kemi, I am interested in the PMHNP Review program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' ),
+		'points'   => array( 'Target Candidate: NP graduates (FNP, AGACNP, PMHNP, AGPCNP) preparing for ANCC certification and licensure.', 'Deep dive into psychotropics receptor affinities, neurobiology, and black-box warnings.' ),
+		'url'      => 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlencode( 'Hello Dr. Kemi, I am interested in the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' ),
 	),
 );
 
@@ -106,10 +106,10 @@ $consult = 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlencod
 		<div class="classes-hero__body reveal">
 			<div><span class="badge classes-hero__badge"><i class="far fa-dot-circle" aria-hidden="true"></i> Clinical Board Preparation Catalog</span></div>
 			<h1 class="e-title classes-hero__title">Our Nursing &amp; Board Review Classes</h1>
-			<div class="e-text classes-hero__text"><p>Expert-led, high-yield preparation courses designed by <strong>Dr. Adekemi Akinlawon (DNP, PMHNP-BC, RN)</strong> to ensure first-time pass success on NCLEX-RN/PN and PMHNP Board examinations.</p></div>
+			<div class="e-text classes-hero__text"><p>Expert-led, high-yield preparation courses designed by <strong>Dr. Adekemi Akinlawon (DNP, PMHNP-BC, RN)</strong> to ensure first-time pass success on NCLEX-RN/PN and NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) Board examinations.</p></div>
 			<nav class="classes-hero__jump" aria-label="<?php esc_attr_e( 'Jump to a class', 'purity' ); ?>">
 				<a class="e-btn" href="#nclex">NCLEX-RN / PN</a>
-				<a class="e-btn" href="#pmp">PMHNP Certification</a>
+				<a class="e-btn" href="#pmp">NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP )</a>
 				<a class="e-btn" href="#lmr">Last Minute Review</a>
 				<a class="e-btn" href="#quick">Intensive Sprints &amp; Quick Reviews</a>
 			</nav>

@@ -112,7 +112,7 @@ $socials = array(
 				<div><p>Through expert-led instruction, structured review sessions, comprehensive study materials, and dedicated practice question sessions, you'll master essential concepts across your chosen specialty in a focused and practical learning environment.</p></div>
 			</div>
 			<div class="reveal">
-				<a class="e-btn home-np__btn" href="<?php echo purity_whatsapp( 'Hello purity, I am interested in the PMHNP Review program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' ); ?>">Register now</a>
+				<a class="e-btn home-np__btn" href="<?php echo purity_whatsapp( 'Hello purity, I am interested in the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' ); ?>">Register now</a>
 			</div>
 		</div>
 	</div>

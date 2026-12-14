@@ -14,7 +14,7 @@
 				<a class="site-footer__logo" href="<?php echo purity_url( '/' ); ?>">
 					<?php echo wp_get_attachment_image( 21, 'large', false, array( 'alt' => '' ) ); ?>
 				</a>
-				<p class="site-footer__about">Academic excellence for healthcare professionals. Specializing in NCLEX and PMHNP board certification prep.</p>
+				<p class="site-footer__about">Academic excellence for healthcare professionals. Specializing in NCLEX and NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) board certification prep.</p>
 				<ul class="social-icons" aria-label="<?php esc_attr_e( 'Social media', 'purity' ); ?>">
 					<li><a class="social-icons__link" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
 					<li><a class="social-icons__link" aria-label="X-twitter"><i class="fab fa-x-twitter" aria-hidden="true"></i></a></li>

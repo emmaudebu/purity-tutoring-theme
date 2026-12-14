@@ -57,9 +57,9 @@ class SWE_Plugin {
 					'icon'  => '🩺'
 				],
 				[
-					'title' => 'PMHNP Information',
-					'desc'  => 'Get information about our PMHNP review programs.',
-					'msg'   => 'Hello {business_name}, I am interested in the PMHNP Review program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.',
+					'title' => 'NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) Information',
+					'desc'  => 'Get information about our NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) programs.',
+					'msg'   => 'Hello {business_name}, I am interested in the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.',
 					'icon'  => '👩🏾⚕️'
 				],
 				[

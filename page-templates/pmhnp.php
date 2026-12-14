@@ -7,7 +7,7 @@
 
 get_header();
 
-$whatsapp = 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlencode( 'Hello Dr. Kemi, I am interested in the PMHNP Review program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' );
+$whatsapp = 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlencode( 'Hello Dr. Kemi, I am interested in the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) program. Please provide me with information about the course, upcoming classes, fees, duration, and registration process. Thank you.' );
 ?>
 
 <section class="np-hero band--overlay" style="--overlay:url(<?php echo esc_url( purity_media( 200 ) ); ?>)">
@@ -30,7 +30,7 @@ $whatsapp = 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlenco
 <section class="np-intro">
 	<div class="band__inner np-intro__inner">
 		<h2 class="e-title np-intro__title reveal">Program Highlights</h2>
-		<div class="e-text np-intro__text reveal"><p>A comprehensive, structured approach to mastering the PMHNP board exam.</p></div>
+		<div class="e-text np-intro__text reveal"><p>A comprehensive, structured approach to mastering the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) board exam.</p></div>
 	</div>
 </section>
 
@@ -39,7 +39,7 @@ $whatsapp = 'https://api.whatsapp.com/send?phone=12813729148&text=' . rawurlenco
 		<div class="highlight-card highlight-card--wide reveal">
 			<span class="highlight-card__icon" style="--fg:#fffe02;--bg:#0c066d"><i class="far fa-calendar-alt" aria-hidden="true"></i></span>
 			<h3 class="highlight-card__title">4-Week Intensive Syllabus</h3>
-			<p class="highlight-card__text">A focused, accelerated curriculum covering all domains of the PMHNP exam. Optimize your study time with high-yield content.</p>
+			<p class="highlight-card__text">A focused, accelerated curriculum covering all domains of the NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) exam. Optimize your study time with high-yield content.</p>
 		</div>
 		<div class="highlight-card highlight-card--narrow reveal">
 			<span class="highlight-card__icon" style="--fg:#fff;--bg:#0c066d"><i class="far fa-question-circle" aria-hidden="true"></i></span>

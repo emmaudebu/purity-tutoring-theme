@@ -23,7 +23,7 @@ class Purity_Enquiry_Form {
 
 	/** Program choices shown in the "Select Program" dropdown. */
 	public static function programs() {
-		return apply_filters( 'purity_enquiry_programs', array( 'NCLEX-RN', 'PMHNP certification review', 'Other inquires' ) );
+		return apply_filters( 'purity_enquiry_programs', array( 'NCLEX-RN', 'NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP )', 'Other inquires' ) );
 	}
 
 	/**

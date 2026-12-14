@@ -62,7 +62,7 @@ $reasons = array(
 			<div class="about-founder__body reveal">
 				<div class="e-text about-founder__text">
 					<p>Dr. Kemi believes that passing nursing boards isn't just about memorization—it's about understanding the core physiological principles and applying them to clinical scenarios.</p>
-					<p>Her methodology breaks down dense medical literature into digestible, high-yield chunks, focusing heavily on critical thinking and test-taking strategies specific to the NCLEX and PMHNP exams.</p>
+					<p>Her methodology breaks down dense medical literature into digestible, high-yield chunks, focusing heavily on critical thinking and test-taking strategies specific to the NCLEX and NP REVIEW ( FNP, AGACNP, PMHNP , AGPCNP ) exams.</p>
 				</div>
 				<ul class="icon-list check-list check-list--light">
 					<li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Personalized study plans</span></li>
