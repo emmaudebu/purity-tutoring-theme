@@ -11,9 +11,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /**
  * URL of a media-library attachment. Pages reference images by attachment ID
- * so they keep working when the site moves between domains.
+ * so they keep working when the site moves between domains. A path such as
+ * 'assets/img/flyer.jpg' points at an image shipped with the theme instead.
  */
 function purity_media( $attachment_id ) {
+	if ( ! is_numeric( $attachment_id ) ) {
+		return PURITY_URI . ltrim( $attachment_id, '/' );
+	}
 	$url = wp_get_attachment_url( $attachment_id );
 	return $url ? $url : '';
 }

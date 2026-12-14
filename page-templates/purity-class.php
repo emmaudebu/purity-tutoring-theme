@@ -49,7 +49,7 @@ $programs = array(
 		'url'      => purity_whatsapp( 'Hello Dr Kemi, I am interested in your last-minute review program for NCLEX. I would like more information about the available classes, schedule, course duration, fees, and registration process. Thank you.' ),
 	),
 	array(
-		'image'    => 1179,
+		'image'    => 'assets/img/np-review-flyer.jpg',
 		'bg'       => '#034d28',
 		'height'   => 446,
 		'anchor'   => 'pmp',
